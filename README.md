@@ -13,7 +13,7 @@
 
 <br />
 
-[Download the app](#how-to-get-the-app) · [What it does](#what-you-can-do) · [Need help?](#need-help) · [Privacy](https://mysutra.ai/privacy-policy)
+[Download the app]([#how-to-get-the-app](https://github.com/SutraAI-in/mysutra-ai/releases/download/public-web/mySutra.ai2.0.1.apk)) · [What it does](#what-you-can-do) · [Need help?](#need-help) · [Privacy](https://mysutra.ai/privacy-policy)
 
 </div>
 
