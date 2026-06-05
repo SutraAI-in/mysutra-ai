@@ -6,14 +6,14 @@
 
 <br />
 
-![Version](https://img.shields.io/badge/Version-2.0.1-2D6A4F?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-2.0.2-2D6A4F?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Public%20Beta-40916C?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Android-1B4332?style=for-the-badge)
 
 
 <br />
 
-[Download the app](https://github.com/SutraAI-in/mysutra-ai/releases/download/public-web/mySutra.ai2.0.1.apk)· [What it does](#what-you-can-do) · [Need help?](#need-help) · [Privacy](https://mysutra.ai/privacy-policy)
+[What it does](#what-you-can-do) · [Need help?](#need-help) · [Privacy](https://mysutra.ai/privacy-policy)
 
 </div>
 
@@ -21,7 +21,7 @@
 
 ## Welcome
 
-**mySutra.ai version 2.0.1** is ready for anyone who wants to try it early. This is our **public beta** on **Android**: real people using the app while we keep improving it.
+**mySutra.ai 2.0** is ready for anyone who wants to try it early. This is our **public beta** on **Android**: real people using the app while we keep improving it.
 
 Eating well is hard when you have to type every meal into an app. With mySutra.ai you can **take a photo of your food** and see calories and nutrition in simple terms. You can **chat with an AI coach** that remembers what you ate and how active you've been, so the advice fits your day.
 
@@ -48,7 +48,7 @@ You can also track water, follow meal ideas, log activity, and earn small reward
 **For Android phones only right now.**
 
 1. On this page, open the **Releases** tab (near the top, next to Code).  
-2. Tap the newest release (**mySutra.ai 2.0.1**, Public Beta).  
+2. Tap the newest release (**mySutra.ai 2.0**, Public Beta).  
 3. Under **Assets**, download the app file (it ends in `.apk`).  
 4. Open the file on your phone. If your phone asks whether you trust this install, choose **Allow** or **Install anyway** for your browser or Files app.  
 5. When install finishes, open **mySutra.ai** and sign up or log in.
@@ -61,7 +61,7 @@ You can also track water, follow meal ideas, log activity, and earn small reward
 
 ---
 
-## What's new in version 2.0.1
+## What's new in version 2.0
 
 - A fresh look and an easier daily home screen  
 - A simpler way to scan food, see results, and look back at past scans  
@@ -79,7 +79,7 @@ Something not working? A screen that does not make sense? We want to hear from y
 
 **Visit:** [mysutra.ai](https://mysutra.ai)  
 
-It helps if you tell us your **phone model**, that you are on **version 2.0.1 (Public Beta, Android)**, and what happened (for example: "food scan stuck on loading").
+It helps if you tell us your **phone model**, that you are on **version 2.0 (Public Beta, Android)**, and what happened (for example: "food scan stuck on loading").
 
 ---
 
@@ -99,7 +99,7 @@ mySutra.ai gives general tips about food, fitness, and wellness. **It does not r
 
 <div align="center">
 
-**Thank you for being part of the mySutra.ai 2.0.1 public beta on Android.**
+**Thank you for being part of the mySutra.ai 2.0 public beta on Android.**
 
 *© 2026 mySutra.ai*
 
